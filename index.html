@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polaris Design System - UI Kit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="ui-kit-page">
+      <h1>Polaris Design System - UI Kit</h1>
+      <p style="color: var(--polaris-text-secondary); margin-bottom: 2rem;">
+        Component showcase demonstrating custom Polaris-inspired design system
+      </p>
+
+      <!-- Color Palette -->
+      <h2 class="section-heading">Color Palette</h2>
+      <article>
+        <header>Primary Colors</header>
+        <div class="grid-2col">
+          <div class="stack-horizontal">
+            <span class="color-swatch" style="background-color: var(--polaris-brand);"></span>
+            <div>
+              <strong>Brand Primary (Black)</strong>
+              <br /><small>#303030 - Buttons, checkboxes, primary actions</small>
+            </div>
+          </div>
+          <div class="stack-horizontal">
+            <span class="color-swatch" style="background-color: var(--polaris-blue);"></span>
+            <div>
+              <strong>Action Blue</strong>
+              <br /><small>#006fbb - Links</small>
+            </div>
+          </div>
+          <div class="stack-horizontal">
+            <span class="color-swatch" style="background-color: var(--polaris-red);"></span>
+            <div>
+              <strong>Critical Red</strong>
+              <br /><small>#d72c0d - Destructive actions</small>
+            </div>
+          </div>
+          <div class="stack-horizontal">
+            <span class="color-swatch" style="background-color: var(--polaris-yellow);"></span>
+            <div>
+              <strong>Warning Yellow</strong>
+              <br /><small>#f1c21b - Warnings</small>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Typography -->
+      <h2 class="section-heading">Typography</h2>
+      <article>
+        <header>Headings & Text</header>
+        <h1>Heading 1 - 28px</h1>
+        <h2>Heading 2 - 22px</h2>
+        <h3>Heading 3 - 18px</h3>
+        <h4>Heading 4 - 16px</h4>
+        <p>
+          Body text in Polaris uses <strong>-apple-system</strong> font stack for
+          native look and feel. This is a regular paragraph with some
+          <strong>bold text</strong>, <em>italic text</em>, and
+          <a href="#">a link example</a>.
+        </p>
+        <p><small>Small text for secondary information - 13px</small></p>
+      </article>
+
+      <!-- Buttons -->
+      <h2 class="section-heading">Buttons</h2>
+      <article>
+        <header>Button Variants</header>
+        <div class="stack-vertical">
+          <div class="stack-horizontal" style="flex-wrap: wrap;">
+            <button>Primary Button</button>
+            <button class="secondary">Secondary Button</button>
+            <button class="destructive">Destructive Button</button>
+            <button class="plain">Plain Button</button>
+            <button disabled>Disabled Button</button>
+          </div>
+
+          <hr />
+
+          <div>
+            <p><strong>Button sizes:</strong></p>
+            <div class="stack-horizontal" style="flex-wrap: wrap; margin-top: 0.5rem;">
+              <button style="font-size: 0.8125rem; padding: 0.25rem 0.625rem; min-height: 1.75rem;">Small</button>
+              <button>Medium (Default)</button>
+              <button style="font-size: 0.9375rem; padding: 0.5rem 1rem; min-height: 2.5rem;">Large</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Form Elements -->
+      <h2 class="section-heading">Form Elements</h2>
+      <article>
+        <header>Inputs & Controls</header>
+
+        <div class="grid-2col">
+          <div>
+            <label for="text-input">Text Input</label>
+            <input
+              type="text"
+              id="text-input"
+              placeholder="Enter text here..."
+            />
+          </div>
+
+          <div>
+            <label for="email-input">Email Input</label>
+            <input
+              type="email"
+              id="email-input"
+              placeholder="you@example.com"
+            />
+          </div>
+
+          <div>
+            <label for="number-input">Number Input</label>
+            <input
+              type="number"
+              id="number-input"
+              placeholder="0"
+            />
+          </div>
+
+          <div>
+            <label for="select-input">Select Dropdown</label>
+            <select id="select-input">
+              <option>Select an option</option>
+              <option>Option 1</option>
+              <option>Option 2</option>
+              <option>Option 3</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="margin-top: 1.5rem;">
+          <label for="textarea">Textarea</label>
+          <textarea
+            id="textarea"
+            rows="3"
+            placeholder="Enter multiple lines of text..."
+          ></textarea>
+        </div>
+
+        <div style="margin-top: 1.5rem;">
+          <label>
+            <input type="checkbox" checked />
+            Checkbox - I agree to the terms and conditions
+          </label>
+        </div>
+
+        <div style="margin-top: 0.5rem;">
+          <label>
+            <input type="checkbox" />
+            Checkbox - Send me email updates
+          </label>
+        </div>
+
+        <fieldset style="margin-top: 1.5rem;">
+          <legend>Radio Button Group</legend>
+          <label>
+            <input type="radio" name="option" checked />
+            Option 1
+          </label>
+          <label>
+            <input type="radio" name="option" />
+            Option 2
+          </label>
+          <label>
+            <input type="radio" name="option" />
+            Option 3
+          </label>
+        </fieldset>
+
+        <div style="margin-top: 1.5rem;">
+          <h4>Disabled State</h4>
+          <input
+            type="text"
+            placeholder="Disabled input"
+            disabled
+          />
+        </div>
+      </article>
+
+      <!-- Cards -->
+      <h2 class="section-heading">Cards</h2>
+
+      <!-- Horizontal Card Example -->
+      <article class="card-horizontal">
+        <div class="card-content">
+          <header style="margin-bottom: 0.25rem;">Product Walkthrough Video</header>
+          <p style="margin-bottom: 0; color: var(--polaris-text-secondary);">
+            Learn how to set up and use the product features
+          </p>
+        </div>
+        <div class="card-actions">
+          <button class="secondary">Show Video</button>
+        </div>
+      </article>
+
+      <div class="grid-2col">
+        <article>
+          <header>Card with Header</header>
+          <p>
+            Cards are used to group related content. They use semantic
+            <code>&lt;article&gt;</code> element styled with
+            Polaris design tokens.
+          </p>
+          <button class="secondary">Action Button</button>
+        </article>
+
+        <article>
+          <p>
+            <strong>Card without header</strong>
+          </p>
+          <p>
+            This card doesn't have a header element but still maintains
+            consistent spacing and styling.
+          </p>
+        </article>
+      </div>
+
+      <!-- Banners -->
+      <h2 class="section-heading">Banners</h2>
+      <article>
+        <header>Feedback Messages</header>
+
+        <div class="banner success">
+          <div>
+            <strong>Success!</strong> Your changes have been saved successfully.
+          </div>
+        </div>
+
+        <div class="banner info">
+          <div>
+            <strong>Information</strong> Here's something you should know about this feature.
+          </div>
+        </div>
+
+        <div class="banner warning">
+          <div>
+            <strong>Warning!</strong> This action may have consequences.
+          </div>
+        </div>
+
+        <div class="banner critical">
+          <div>
+            <strong>Error!</strong> Something went wrong. Please try again.
+          </div>
+        </div>
+      </article>
+
+      <!-- Badges -->
+      <h2 class="section-heading">Badges</h2>
+      <article>
+        <header>Status Indicators</header>
+        <div class="stack-horizontal" style="flex-wrap: wrap;">
+          <span class="badge success">Active</span>
+          <span class="badge info">New</span>
+          <span class="badge warning">Pending</span>
+          <span class="badge critical">Expired</span>
+        </div>
+      </article>
+
+      <!-- Layout Helpers -->
+      <h2 class="section-heading">Layout & Spacing</h2>
+      <article>
+        <header>Stack Layouts</header>
+
+        <h4>Vertical Stack (gap: 1rem)</h4>
+        <div class="stack-vertical example-container">
+          <div style="padding: 0.5rem; background: white; border-radius: 4px;">Item 1</div>
+          <div style="padding: 0.5rem; background: white; border-radius: 4px;">Item 2</div>
+          <div style="padding: 0.5rem; background: white; border-radius: 4px;">Item 3</div>
+        </div>
+
+        <h4>Horizontal Stack (gap: 1rem)</h4>
+        <div class="stack-horizontal example-container" style="flex-wrap: wrap;">
+          <div style="padding: 0.5rem; background: white; border-radius: 4px;">Item 1</div>
+          <div style="padding: 0.5rem; background: white; border-radius: 4px;">Item 2</div>
+          <div style="padding: 0.5rem; background: white; border-radius: 4px;">Item 3</div>
+        </div>
+
+        <hr />
+
+        <h4>Grid Layouts</h4>
+        <div class="grid-3col">
+          <div style="padding: 1rem; background: var(--polaris-surface-subdued); border-radius: 4px; text-align: center;">
+            Grid Item 1
+          </div>
+          <div style="padding: 1rem; background: var(--polaris-surface-subdued); border-radius: 4px; text-align: center;">
+            Grid Item 2
+          </div>
+          <div style="padding: 1rem; background: var(--polaris-surface-subdued); border-radius: 4px; text-align: center;">
+            Grid Item 3
+          </div>
+        </div>
+      </article>
+
+      <!-- Loading States -->
+      <h2 class="section-heading">Loading States</h2>
+      <article>
+        <header>Progress Indicators</header>
+        <article aria-busy="true">Loading content...</article>
+        <p><small>Uses CSS-only loading spinner with <code>aria-busy</code> attribute</small></p>
+      </article>
+
+      <!-- Modal Dialog -->
+      <h2 class="section-heading">Modal Dialog</h2>
+      <article>
+        <header>Polaris-Style Modal</header>
+        <p>Native HTML <code>&lt;dialog&gt;</code> element styled with Polaris design and smooth animations.</p>
+
+        <button onclick="document.getElementById('demo-modal').showModal()">
+          Open Modal
+        </button>
+
+        <dialog id="demo-modal">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h3 class="modal-title">Modal Title</h3>
+              <button
+                class="modal-close"
+                aria-label="Close"
+                onclick="document.getElementById('demo-modal').close()"
+              >×</button>
+            </div>
+            <div class="modal-body">
+              <p>
+                This is a Polaris-styled modal dialog with smooth fade and scale animations.
+                The modal uses native HTML dialog element with custom CSS for Polaris design.
+              </p>
+              <p style="margin-bottom: 0;">
+                Click outside the modal or press <kbd>Esc</kbd> to close.
+              </p>
+            </div>
+            <div class="modal-footer">
+              <button
+                class="secondary"
+                onclick="document.getElementById('demo-modal').close()"
+              >
+                Cancel
+              </button>
+              <button onclick="document.getElementById('demo-modal').close()">
+                Confirm
+              </button>
+            </div>
+          </div>
+        </dialog>
+      </article>
+
+      <!-- Tooltips -->
+      <h2 class="section-heading">Tooltips</h2>
+      <article>
+        <header>CSS-Only Tooltips</header>
+        <p>
+          Hover over
+          <span data-tooltip="This is a helpful tooltip!" style="text-decoration: underline dotted; cursor: help;">
+            this text
+          </span>
+          to see a tooltip. Or hover over this
+          <button data-tooltip="Button tooltip" data-placement="top" class="secondary" style="display: inline;">
+            button
+          </button>
+          with tooltip.
+        </p>
+      </article>
+
+      <!-- Design Tokens Reference -->
+      <h2 class="section-heading">Design Tokens Reference</h2>
+      <article>
+        <header>CSS Variables</header>
+        <p>All Polaris design tokens are available as CSS custom properties:</p>
+
+        <h4>Colors</h4>
+        <pre style="background: var(--polaris-surface-subdued); padding: 1rem; border-radius: 4px; font-size: 0.75rem; overflow-x: auto;">
+--polaris-green: #008060
+--polaris-blue: #006fbb
+--polaris-red: #d72c0d
+--polaris-yellow: #f1c21b
+
+--polaris-text: #202223
+--polaris-text-secondary: #6d7175
+--polaris-border: #c9cccf
+--polaris-surface: #ffffff
+--polaris-background: #f6f6f7</pre>
+
+        <h4>Usage Example</h4>
+        <pre style="background: var(--polaris-surface-subdued); padding: 1rem; border-radius: 4px; font-size: 0.75rem; overflow-x: auto;">
+.my-component {
+  color: var(--polaris-text);
+  background: var(--polaris-surface);
+  border: 1px solid var(--polaris-border);
+  border-radius: var(--border-radius);
+}</pre>
+      </article>
+
+      <hr style="margin: 3rem 0;" />
+
+      <div style="text-align: center; color: var(--polaris-text-secondary);">
+        <p>
+          <strong>UI Kit Complete</strong><br />
+          All components use custom Polaris-inspired design system
+        </p>
+        <p><small>Bundle size: ~8KB CSS (no framework dependencies!)</small></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
